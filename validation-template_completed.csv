@@ -1,0 +1,10 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 a=1 b=1; q_reg after one clock edge),1,1,PASS,"evidence/tb_report.csv rows V01 and COMB_T08; evidence/sim-log.txt"
+T02,Missing or empty input (blank input_b in synthetic-negative-cases.csv N01),Rejected (accepted=0),Rejected (accepted=0; 4 of 6 fields parsed),PASS,"tb_report.csv row V02; sim-log.txt 'N01 fields parsed=4 (6 required) accepted=0'. Floating pin input_a=z gave x not 0 (V04 PASS)"
+T03,Constraint violation (input_a=2; inputs must be 0 or 1; N02),Rejected (accepted=0),Rejected (accepted=0),PASS,"tb_report.csv row V03; sim-log.txt 'N02 fields parsed=6 accepted=0'"
+T04,Reset priority (reset=1 with enable=a=b=1),0,0,PASS,"tb_report.csv rows R01 and COMB_T16"
+T05,Synchronous reset (q_reg unchanged before edge then cleared on edge),1 then 0,1 then 0,PASS,"tb_report.csv rows R02 and R03"
+T06,Enable=0 blocks output,0,0,PASS,"tb_report.csv row R04"
+T07,All 16 practice rows q_comb vs expected_output,16 of 16 match,16 of 16 match,PASS,"tb_report.csv group COMBINATIONAL"
+T08,Task 01 truth table vs Verilog design,16 of 16 match,16 of 16 match,PASS,"tb_report.csv group TASK01_TT"
+T09,Registered output q_reg after a clock edge for all 16 rows in order,16 of 16 match,16 of 16 match,PASS,"tb_report.csv group REGISTERED"

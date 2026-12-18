@@ -1,0 +1,58 @@
+check_id,group,description,expected,observed,status
+PWR,POWERUP,q_reg is 0 before the first clock edge,0,0,PASS
+COMB_T01,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T02,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T03,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T04,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T05,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T06,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T07,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T08,COMBINATIONAL,q_comb vs expected_output,1,1,PASS
+COMB_T09,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T10,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T11,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T12,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T13,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T14,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T15,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+COMB_T16,COMBINATIONAL,q_comb vs expected_output,0,0,PASS
+TT1_T01,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T02,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T03,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T04,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T05,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T06,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T07,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T08,TASK01_TT,q_comb vs Task 01 truth table,1,1,PASS
+TT1_T09,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T10,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T11,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T12,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T13,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T14,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T15,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+TT1_T16,TASK01_TT,q_comb vs Task 01 truth table,0,0,PASS
+REG_T01,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T02,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T03,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T04,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T05,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T06,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T07,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T08,REGISTERED,q_reg after clock edge vs expected_output,1,1,PASS
+REG_T09,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T10,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T11,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T12,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T13,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T14,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T15,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+REG_T16,REGISTERED,q_reg after clock edge vs expected_output,0,0,PASS
+V01,VALIDATION,normal input: q_reg=1 after edge,1,1,PASS
+V02,VALIDATION,blank input_b in CSV is rejected (accepted=0),0,0,PASS
+V03,VALIDATION,input_a=2 in CSV is rejected (accepted=0),0,0,PASS
+V04,VALIDATION,floating input_a=z gives x instead of silent 0,x,x,PASS
+R01,RESET,reset priority: q_comb=0 when reset=1,0,0,PASS
+R02,RESET,sync reset: q_reg unchanged before edge,1,1,PASS
+R03,RESET,sync reset: q_reg cleared on edge,0,0,PASS
+R04,RESET,enable=0 blocks output,0,0,PASS
